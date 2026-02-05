@@ -12,6 +12,7 @@ const HeroSection = () => {
             <div className="blob blob-center"></div>
 
             <div className="container z-2 position-relative">
+                
                 <div className="row justify-content-center text-center">
                     <div className="col-lg-9">
 
