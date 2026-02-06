@@ -19,7 +19,7 @@ const BlogFilter = ({ searchTerm, setSearchTerm, categories, activeCategory, set
                     </div>
 
                     {/* Categories */}
-                    <div className="d-flex flex-wrap justify-content-center justify-content-lg-start gap-2">
+                    <div className="d-flex flex-wrap justify-content-center  gap-2">
                         <button
                             className={`btn-dark rounded-4 px-3 py-2 fw-medium ${activeCategory === "جميع المقالات" ? "active" : ""}`}
                             onClick={() => setActiveCategory("جميع المقالات")}

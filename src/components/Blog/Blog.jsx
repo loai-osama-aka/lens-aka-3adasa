@@ -6,7 +6,7 @@ import BlogFilter from './../BlogFilter/BlogFilter';
 import postsData from "../../posts.json";
 import BlogsCards from './../BlogsCards/BlogsCards';
 import NoPosts from './../NoPosts/Noposts';
-import { Outlet } from 'react-router-dom';
+
 
 
 
@@ -39,11 +39,11 @@ const Blog = () => {
                 setSearchTerm={setSearchTerm}
                 activeCategory={activeCategory}
                 setActiveCategory={setActiveCategory}
-                />
+            />
 
             {filteredPosts.length == 0 ? <NoPosts resetFilters={resetFilters} /> : <BlogsCards posts={filteredPosts} viewMode={viewMode} setViewMode={setViewMode} />}
-                
-               
+
+
         </>
     )
 }

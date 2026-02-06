@@ -4,9 +4,9 @@ import { Link } from 'react-router-dom';
 const BlogContentHero = ({ post }) => {
     return (
         <section className="blog-hero position-relative overflow-hidden">
-            
+
             <img src={post.image} alt={post.title} className="position-absolute top-0 start-0 w-100 h-100 object-fit-cover  " />
-            
+
             <div className="gradient-top position-absolute top-0 start-0 w-100 h-100"></div>
             <div className="gradient-side position-absolute top-0 start-0 w-100 h-100"></div>
             {/* الـ breadcrumb */}
@@ -21,7 +21,7 @@ const BlogContentHero = ({ post }) => {
                 </nav>
             </div>
             {/* المحتوى */}
-            <div className="position-absolute bottom-0 start-0 end-0 p-4 p-md-5">
+            <div className=" container position-absolute bottom-0 start-0 end-0 p-4 p-md-5">
                 <div className="mx-auto" >
                     {/* الكاتيجوري + التاريخ + وقت القراءة */}
                     <div className="d-flex flex-wrap align-items-center gap-3 mb-4">

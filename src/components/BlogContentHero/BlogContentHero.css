@@ -1,6 +1,6 @@
 .blog-hero {
     height: 80vh;
-    
+
 }
 
 .gradient-top {
@@ -12,20 +12,10 @@
 }
 
 .hero-title {
-    font-size: 2rem;
+    font-size: 3rem;
 }
 
-@media (min-width: 768px) {
-    .hero-title {
-        font-size: 3rem;
-    }
-}
 
-@media (min-width: 992px) {
-    .hero-title {
-        font-size: 3.5rem;
-    }
-}
 
 .bg-orange {
     background-color: #f97316;

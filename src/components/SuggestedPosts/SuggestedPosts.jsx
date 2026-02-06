@@ -35,7 +35,7 @@ const SuggestedPosts = ({ category, currentSlug }) => {
                             <Link
                                 to={`/blog/${post.slug}`}
                                 onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-                                className="suggest-card group d-block text-decoration-none"
+                                className="suggest-card  d-block text-decoration-none"
                             >
                                 <div className="position-relative overflow-hidden suggest-img">
                                     <img
@@ -49,7 +49,7 @@ const SuggestedPosts = ({ category, currentSlug }) => {
                                     </span>
                                 </div>
                                 <div className="p-3">
-                                    <h3 className="fw-bold text-white mb-2 suggest-title">
+                                    <h3 className="fw-bold  mb-2 suggest-title">
                                         {post.title}
                                     </h3>
                                     <div className="d-flex justify-content-between align-items-center text-secondary small">

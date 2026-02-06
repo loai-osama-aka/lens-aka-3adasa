@@ -1,4 +1,3 @@
-/* Icon circle */
 .icon-suggest {
   width: 48px;
   height: 48px;
@@ -10,18 +9,6 @@
   justify-content: center;
 }
 
-/* Orange colors */
-.bg-orange {
-  background-color: #f97316 !important;
-}
-.text-orange {
-  color: #f97316 !important;
-}
-.hover-orange:hover {
-  color: #ea580c !important;
-}
-
-/* Suggest Card */
 .suggest-card {
   background: #111111;
   border: 1px solid #262626;
@@ -32,11 +19,9 @@
   border-color: rgba(249, 115, 22, 0.3);
 }
 
-/* Image wrapper */
 .suggest-img {
   height: 200px;
-  border-top-left-radius: 16px;
-  border-top-right-radius: 16px;
+  border-radius: 16px;
   overflow: hidden;
   position: relative;
 }
@@ -47,22 +32,20 @@
   transform: scale(1.1);
 }
 
-/* Overlay gradient */
 .overlay-gradient {
   position: absolute;
   inset: 0;
   background: linear-gradient(to top, #111111, transparent);
 }
 
-/* Title hover */
 .suggest-title {
   transition: color 0.3s;
+  color: white;
 }
 .suggest-card:hover .suggest-title {
   color: #f97316;
 }
 
-/* Group hover arrow effect */
 .group-hover-arrow {
   transition: transform 0.3s;
 }

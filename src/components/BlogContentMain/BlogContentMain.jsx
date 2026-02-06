@@ -36,14 +36,12 @@ const BlogContentMain = ({ post }) => {
         <div className="section-bg" >
             <section className="container py-5">
                 <div className="row g-5">
-                    {/* المحتوى الأساسي */}
                     <div className="col-lg-8 order-2 order-lg-1">
-                        {/* الاقتباس */}
                         <div className="p-4 bg-gradient-orange rounded-3 border border-orange mb-4">
                             <p className="fs-5 text-light fst-italic">"{post.excerpt}"</p>
                         </div>
 
-                        {/* المحتوى */}
+                        {/* ال content */}
                         <div className="prose-custom">
                             {contentData.map((block, index) =>
                                 block.type === "intro" ? (
@@ -66,7 +64,7 @@ const BlogContentMain = ({ post }) => {
                             )}
                         </div>
 
-                        {/* الوسوم */}
+                        {/* tags */}
                         <div className="p-4 bg-dark rounded-3 border border-secondary mt-5">
                             <div className="d-flex align-items-center gap-3 mb-3">
                                 <div className="icon-box">
@@ -83,7 +81,7 @@ const BlogContentMain = ({ post }) => {
                             </div>
                         </div>
 
-                        {/* المشاركة */}
+                        {/* share blog */}
                         <div className="p-4 bg-dark rounded-3 border border-secondary mt-4">
                             <div className="d-flex justify-content-between flex-wrap gap-3 mb-3">
                                 <div className="d-flex align-items-center gap-3">
@@ -109,7 +107,7 @@ const BlogContentMain = ({ post }) => {
                             </div>
                         </div>
 
-                        {/* الكاتب */}
+                        {/* author data */}
                         <div className="author-box mt-4">
                             <div className="d-flex flex-column flex-sm-row align-items-center align-items-sm-start gap-4">
 
@@ -133,10 +131,9 @@ const BlogContentMain = ({ post }) => {
 
                     </div>
 
-                    {/* الـ aside */}
+
                     <aside className="col-lg-4 order-1 order-lg-2">
-                        <div className="sticky-top" style={{ top: "100px" }}>
-                            {/* محتويات المقال */}
+                        <div className="sticky-top">
                             <div className="p-4 bg-dark rounded-3 border border-secondary mb-4">
                                 <div className="d-flex align-items-center gap-3 mb-3">
                                     <div className="icon-box">
@@ -182,9 +179,7 @@ const BlogContentMain = ({ post }) => {
 
                                 </div>
                             </div>
-
-
-                            {/* CTA */}
+                            {/* subscribe */}
                             <div className="mt-3 subscribe-box">
                                 <div className="text-center">
 
